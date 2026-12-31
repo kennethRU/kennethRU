@@ -1,4 +1,3 @@
-
 <h1 align="center">Hi 👋, I'm Kenneth Ramírez Ugalde</h1>
 
 <h3 align="center">
@@ -21,7 +20,7 @@
 
 ### 👨‍💻 About Me
 
-I'm an **Information Systems Engineering student at Universidad Nacional de Costa Rica**, with experience in software development, IT support, computer networking, and agile project management.
+I'm an **Information Systems Engineering student at Universidad Nacional de Costa Rica** and a graduate of its **Diploma in Computer Applications Programming** (Nov 2026), with experience in software development, IT support, computer networking, and agile project management.
 
 I have worked as a **Junior Scrum Master and Developer** on a real university software project, combining technical development with Scrum practices and team collaboration.
 
@@ -30,8 +29,9 @@ My background also includes providing technical support, working with institutio
 I'm interested in continuously improving my programming skills, learning new technologies, and contributing to real-world software projects.
 
 - 🎓 Studying **Information Systems Engineering** at Universidad Nacional de Costa Rica.
-- 💻 Interested in **Software Development, Backend Development, and Database Management**.
-- 🚀 Experience working with **Scrum, PHP, Symfony, MySQL, and GitHub Projects**.
+- 💻 Interested in **Software Development, Backend Development, Database Administration, and Data / Machine Learning**.
+- 🚀 Experience working with **Scrum, PHP, Symfony, React, Spring Boot, SQL Server, MySQL, and GitHub Projects**.
+- 🤖 Learning **machine learning with Python, Pandas, and scikit-learn** (Kaggle certified).
 - 🌐 Technical background in **Networking, Telecommunications, and IT Support**.
 - 🐳 Experience with **Docker, Linux, and development environments**.
 - 📚 Continuously learning and exploring new technologies.
@@ -54,7 +54,7 @@ I'm interested in continuously improving my programming skills, learning new tec
 
 **🖥️ Student Assistant — Universidad Nacional de Costa Rica**
 
-*Sep 2024 – 2026*
+*Sep 2024 – Dec 2026*
 
 - Provided technical assistance and troubleshooting for hardware and software.
 - Supported administrative and academic staff with institutional processes.
@@ -91,15 +91,18 @@ I'm interested in continuously improving my programming skills, learning new tec
 <h4 align="center">Frameworks & Development</h4>
 
 <p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="45" title="React"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" width="45" title="Spring Boot"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitejs/vitejs-original.svg" width="45" title="Vite"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/symfony/symfony-original.svg" width="45" title="Symfony"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" width="45" title="Bootstrap"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="45" title="Node.js"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cypressio/cypressio-original.svg" width="45" title="Cypress"/>
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Doctrine-ORM-blue?style=flat-square"/>
   <img src="https://img.shields.io/badge/Twig-Templates-green?style=flat-square"/>
+  <img src="https://img.shields.io/badge/JWT-Auth-black?style=flat-square"/>
   <img src="https://img.shields.io/badge/Scrum-Agile-orange?style=flat-square"/>
 </p>
 
@@ -110,6 +113,17 @@ I'm interested in continuously improving my programming skills, learning new tec
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mariadb/mariadb-original.svg" width="45" title="MariaDB"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" width="45" title="Microsoft SQL Server"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" width="45" title="Oracle"/>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/T--SQL-DMVs%20%26%20Stored%20Procedures-CC2927?style=flat-square"/>
+</p>
+
+<h4 align="center">Data & Machine Learning</h4>
+
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="45" title="Pandas"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" width="45" title="scikit-learn"/>
 </p>
 
 <h4 align="center">Networking, DevOps & Infrastructure</h4>
@@ -142,6 +156,8 @@ I'm interested in continuously improving my programming skills, learning new tec
 
 ### 📜 Certifications
 
+- 🤖 **Intro to Machine Learning** — Kaggle (Dec 2026)
+- 🐍 **Python** — Kaggle (Nov 2026)
 - 🏅 **Scrum Fundamentals Certified (SFC)** — SCRUMstudy
 - 🤖 **Claude Code in Action** — Anthropic
 - 🌐 **CCNAv7: Switching, Routing & Wireless Essentials** — Cisco
@@ -153,6 +169,22 @@ I'm interested in continuously improving my programming skills, learning new tec
 ---
 
 ### 🚀 Featured Projects
+
+#### 🗄️ SQL Server DBA Console
+
+**React + Vite | Spring Boot (Java 17) | T-SQL | Team Project — repository owner**
+
+A web console that monitors Microsoft SQL Server through its system catalog and DMVs: instance status, top queries and blocking, storage growth, backup risk, security auditing, and preventive maintenance.
+
+[View Repository](https://github.com/kennethRU/eif402-consola-dba)
+
+#### 💼 Employment Exchange II
+
+**React | Spring Boot | JWT | MySQL | Academic Project**
+
+A full-stack web app: React frontend consuming a REST API, with a Spring Boot backend, JWT authentication, and MySQL.
+
+[View Repository](https://github.com/kennethRU/Proyecto2_BolsaDeEmpleo)
 
 #### 🎮 Courier Quest V2 — AI Opponent
 
@@ -178,15 +210,7 @@ A product reservation application developed using object-oriented design princip
 
 [View Repository](https://github.com/kennethRU/sistema-de-apartado)
 
-#### 🎲 Creature Game
-
-**C++ | Object-Oriented Programming | UML**
-
-An RPG-style game featuring a combat system and character attribute management.
-
-[View Repository](https://github.com/kennethRU/Juego-Criatura)
-
-#### 💼 Employment Exchange System
+#### 💼 Employment Exchange I
 
 **Java | HTML | CSS | Team Project**
 
