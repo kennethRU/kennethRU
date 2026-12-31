@@ -242,6 +242,7 @@ A job placement system designed to manage employment opportunities and applicati
 Outside of software development, I enjoy:
 
 - 🏀 Basketball
+- 🏃 Running
 - 🚗 Cars and automotive technology
 - 🖥️ Exploring new technologies
 - 📚 Learning and developing new skills
